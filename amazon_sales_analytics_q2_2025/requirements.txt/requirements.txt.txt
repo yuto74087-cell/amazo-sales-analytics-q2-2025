@@ -1,0 +1,4 @@
+pandas: Data loading and cleaning
+jupyter: Notebook interface
+matplotlib: Charts and visuals
+seaborn: Charts and visuals
